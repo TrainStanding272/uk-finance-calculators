@@ -111,16 +111,16 @@ a:hover {
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   flex-wrap: wrap;
 }
 
 .site-nav a {
   text-decoration: none;
   color: var(--ink-secondary);
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   font-weight: 500;
-  padding: 7px 11px;
+  padding: 6px 9px;
   border-radius: var(--radius-sm);
   transition: background-color 0.15s ease, color 0.15s ease;
 }
@@ -660,8 +660,8 @@ select:focus {
 
 .product-thumb {
   width: 100%;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-stone);
   background: var(--bg-subtle);
